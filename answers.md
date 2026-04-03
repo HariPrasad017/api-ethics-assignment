@@ -19,7 +19,7 @@ The API key is exposed in the source code. This violates security best practices
 
 **Fix:** Use environment variables instead.
 
-"""  
+``` 
 python Code
 
 import os
@@ -34,7 +34,7 @@ for page in range(1, 101):
     data = response.json()
     records.extend(data["results"])
 
-"""
+```
 # Violation 2: Excessive Data Collection & Permanent Storage
 
 **Problem:**
@@ -47,7 +47,7 @@ for page in range(1, 101):
 - Respect API rate limits
 - Store only necessary, anonymized data
 
-"""     
+```     
 python code
 
 import time
@@ -79,5 +79,5 @@ for page in range(1, 101):
     time.sleep(1)  # Respect rate limits
 save_to_database(records)
 
-"""
+```
 
